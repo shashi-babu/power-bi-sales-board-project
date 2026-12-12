@@ -12,7 +12,6 @@ It presents important business metrics through interactive charts, KPI cards and
 
 ## 🖥️ Dashboard Preview
 
-![Shashi Ecommerce Sales Dashboard]
 <img width="1918" height="1038" alt="image" src="https://github.com/user-attachments/assets/f9fe1077-d9fe-4c25-bd92-008aecef5fc7" />
 
 ---
